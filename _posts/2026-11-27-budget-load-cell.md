@@ -13,7 +13,7 @@ toc_sticky: true
 ---
 Load cells are a great way to measure force for no-hangs (or tool-hangs), but they can be pricey. I hacked my own together, and shortly after discovered a couple other good options.
 
-My goal with this was to be able to train tool-hangs with higher than bodyweight loads, without involving a bunch of weights. 
+My goal with this was to be able to train tool-hangs with higher than bodyweight loads, without involving a bunch of iron plates. 
 
 {% include figure popup=true image_path="/assets/images/2026-11-27-budget-load-cell/build inverted with dyno.jpg"   %}
 
