@@ -35,8 +35,11 @@ I’ll also mention that you don’t need to run out and buy tools and hardware 
 We have rusting non-stainless ⅜” wedge bolts scattered throughout the Rockies. They were still in use as late as the early 2000’s.  
 Some of the bolts located in dry environments are still in reasonable shape. Others that have seen running or seeping water are scary as hell. Winter climbs in parcticular are often located in wet areas.
 ## Self-drive bolts
-These are everywhere. If you see a hex head bolt or a socket head cap screw in the Rockies, it’s most likely a self-drive. The hex-head Rawl 5-piece bolts that are somewhat common in the US are not really found here. As a rule, self-drives are not stainless steel.  
-Placed well, with no corrosion, in good rock, they can be reasonably solid. But, they are still only 1 ¼” long and you never know what’s inside the hole until you pull them out. They’re generally not to be trusted.
+These are everywhere. If you see a hex head bolt or a socket head cap screw in the Rockies, it’s most likely a self-drive. As a rule, self-drives are not stainless steel.  
+Placed well, with no corrosion, in good rock, they can be reasonably solid. But, they are still only 1 ¼” long and you never know what’s inside the hole until you pull them out. They’re generally not to be trusted.  
+## Rawl-style 5-piece bolts
+There are a some of these hex-head 5-piece bolts around, but they are not very common. If stainless, these are totally up to snuff. If not, they should be retrofit as well.  
+They're easy to confuse with self-drives. To identify them, look for a washer beneath the hex-head, on top of the hanger. Also, if you unscrew them, it will be clear that the visible sleeve is not threaded, since the bolt screws into a cone, which will be deep inside the hole. 
 ## Home-made hangers
 There was an era of home made angle-aluminum hangers that seems to have overlapped with modern wedge bolts. Like a self-drive, possibly strong enough, but not to be trusted. You’ll also find rusting Leeper hangers, and some other less common improvisations.  
 These are likely going to be on an older wedge bolt or self-drive.
