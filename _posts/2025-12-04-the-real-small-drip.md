@@ -11,6 +11,8 @@ toc: true
 toc_label: "Navigation"
 toc_icon: "wrench"
 toc_sticky: true
+tags:
+  - New Routes
 ---
 *The Real Big Drip (RBD)* is one of the most iconic climbs in the Canadian Rockies. With its high flow and susceptibility to chinooks it can be a bit temperamental. But when it’s in, it’s one of the best lines around.
 

@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2024-08-04-snafflehound-spire/cover.jpeg
     teaser: /assets/images/2024-08-04-snafflehound-spire/cover.jpeg
     caption: "Why top out in daylight, when you could top out after midnight"
+tags:
+  - New Routes
 ---
 
 After an incomplete ascent of Leftover Rib, Nic Houser and I decided to return to check out the rib between it and the Gran route. We found rock similar in character to the rest of the mountain, punctuated by some great ~5.10 climbing.

@@ -7,6 +7,8 @@ header:
   overlay_image: /assets/images/nicksnap.jpg
   teaser: /assets/images/nicksnap.jpg
   caption: "Nick Baggaley shows the damage tethers can do to your tools"
+tags:
+  - Gear
 ---
 <a href="https://iceicebeta.com/blog/you-shouldnt-be-falling-on-your-tethers/" target="_blank">You Shouldn’t Be Falling on Your Tethers (Or Should You?)</a>
 

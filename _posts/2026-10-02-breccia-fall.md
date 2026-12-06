@@ -11,6 +11,8 @@ toc: true
 toc_label: "Navigation"
 toc_icon: "wrench"
 toc_sticky: true
+tags:
+  - New Routes
 ---
 
 It seems I’ve become hooked on exploring cool features, cool settings, and cool positions. Sometimes it works out great, with unexpectedly beautiful rock throughout ([Iron Tears](/rimwall), [Juggernaut](/juggernaut)). Sometimes, we fear, and then find, a world of choss ([No Fiesta…](/no-fiesta-no-siesta), [Confessions…](/choss-gobbler)). Sometimes the approach turns into a 5-hour epic through a swamp filled with fallen trees (Haven’t gone back to finish that one yet.)

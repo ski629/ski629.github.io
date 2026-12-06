@@ -16,6 +16,8 @@ gallery:
     url: /assets/images/2026-04-03-addiction/rockice46.jpeg
   - image_path: /assets/images/2026-04-03-addiction/rockice47.jpeg
     url: /assets/images/2026-04-03-addiction/rockice47.jpeg
+tags:
+  - New Routes
 ---
 I think a lot about the stories we tell ourselves, about why we do things. I’ve been trying to keep my stories in line with my reality, and keep my motivations more internal than external.
 

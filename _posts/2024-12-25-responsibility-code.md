@@ -7,6 +7,8 @@ header:
   overlay_image: /assets/images/routename.jpg
   teaser: /assets/images/routename.jpg
   caption: "Letting people know you're climbing Sorc(erer) - Photo Credit: Nick Baggaley"
+tags:
+  - Musings
 ---
 Some years ago now, members of the community got together and created an "Ice Climbing Responsibility Code." <a href="https://willgadd.com/play-safe-the-ice-climbers-responsibility-code/">Will Gadd posted it to his blog</a>, and it has been re-posted in a few forms since then.
 

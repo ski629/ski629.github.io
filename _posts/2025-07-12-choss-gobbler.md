@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2025-07-12-choss-gobbler/cover.jpeg
     teaser: /assets/images/2025-07-12-choss-gobbler/cover.jpeg
     caption: "The choss crux, pitch six"
+tags:
+  - New Routes
 ---
 The striking north-west headwall of Castle Mountain jumps out in the setting sun while driving south from adventures beyond Lake Louise. This face called out to Gavin, as faces sometimes do. He pitched the idea of exploring it, and I was sold immediately. Having no idea what we were up against, we packed cams, nuts, plenty of pins and cord. Our intention was a bolt-free alpine ascent, but we were open to it turning into a ground-up sport climbing adventure. Twenty bolts, two batteries, and a drill got added to the pile. No room for bivvy gear, we’ll just descend at a sensible time if things get out of hand.
 

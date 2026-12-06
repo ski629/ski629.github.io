@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2026-04-27-slipstream/cover.jpeg
     teaser: /assets/images/2026-04-27-slipstream/cover.jpeg
     caption: "Seracs inspire awe and fear"
+tags:
+  - Trip Report
 ---
 
 I've written up a short account of our adventure in this post on Instagram, embedded below.

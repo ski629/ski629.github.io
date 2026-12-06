@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2026-05-19-non-climbing-knots/hammock.jpg
     teaser: /assets/images/2026-05-19-non-climbing-knots/hammock.jpg
     caption: "Just your everyday rainbow unicorn ascending to a hammock in the sky."
+tags:
+  - Technical Systems
 ---
 Climbers have a tendency to use our normal collection of climbing knots for non-climbing applications. That's a big step up from a long series of half hitches, but we can do better. Consider this a 'Select' collection of knots that will take you a bit further.  
 

@@ -7,6 +7,8 @@ header:
   overlay_image: /assets/images/festiglacegroup.jpg
   teaser: /assets/images/festiglacegroup.jpg
   caption: "Festiglace!"
+tags:
+  - Musings
 ---
 Competing with others doesn't come naturally to me. When I share a rope with someone, we are allies, competing against the challenges the mountains offer. Setting off on a red-point burn, I'm competing only with myself.
 

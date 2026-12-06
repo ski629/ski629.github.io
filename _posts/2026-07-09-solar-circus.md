@@ -11,6 +11,8 @@ toc: true
 toc_label: "Navigation"
 toc_icon: "wrench"
 toc_sticky: true
+tags:
+  - New Routes
 ---
 ## A Fuzzy Plan
 Every time I’ve stepped onto the slopes below the final tiers of Polar Circus, I’ve been blown away. The majesty of those ribbons of ice pouring through an immaculate rock amphitheater is awe inspiring. Solar Circus was born out of a desire to experience that awe in a different season, from a different vantage point.

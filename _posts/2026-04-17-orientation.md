@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2026-04-17-orientation/header.jpeg
     teaser: /assets/images/2026-04-17-orientation/header.jpeg
     caption: "I'll be honest, I didn't know what to use for a banner. This is Ha Ling at sunrise, shot from EEOR, at the start of one of my many solo laps on the Rundle Traverse."
+tags:
+  - Musings
 ---
 # Partner Orientation vs Objective Orientation
 You have a free day to get out in the mountains, and you’re fired up. What do you choose first, your partner, or your objective? Maybe it’s something you do without conscious thought. Perhaps you have tick lists of climbs. Or even a tick list of humans.

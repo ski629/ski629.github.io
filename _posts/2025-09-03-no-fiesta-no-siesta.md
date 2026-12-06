@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2025-09-03-no-fiesta-no-siesta/cover.jpeg
     teaser: /assets/images/2025-09-03-no-fiesta-no-siesta/cover.jpeg
     caption: "A sea of gendarmes, through which we passed"
+tags:
+  - New Routes
 ---
 [Nick Baggaley](https://www.frozenlimestone.ca/) has become an archivist of Rockies alpine and winter climbing. He’s pored through decades of climbing journals, guidebooks, and even backup copies of long-defunct online forums. At this point, his knowledge of the history of our climbing might rival that of our old-timers. So when he says that there is an Icefields 11,000er with a tempting unclimbed buttress, you listen.
 

@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2024-01-06-rasputin-roof/cover.jpeg
     teaser: /assets/images/2024-01-06-rasputin-roof/cover.jpeg
     caption: "Sometimes bolting is more awkward and strenuous than climbing!"
+tags:
+  - New Routes
 ---
 Superbok is one of the most classic ice climbs in the range. Not far away, a massive rock roof forms huge hanging daggers every year. You would think someone would have climbed it by now, given how accessible it is, and that it's visible from the highway.
 

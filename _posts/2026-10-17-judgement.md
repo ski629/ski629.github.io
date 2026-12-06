@@ -11,6 +11,8 @@ toc: true
 toc_label: "Navigation"
 toc_icon: "wrench"
 toc_sticky: true
+tags:
+  - New Routes
 ---
 
 Coming off the high of a resounding success on [Keep on Stemming](/stemming), I needed more exploratory rock missions. Gavin was a bit doubtful, pointing to colder temps and shorter days. Eventually, I persuaded him to take a crack at the line he had eyed up originally before we established Solar Circus at the start of the season.

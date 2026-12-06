@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2025-10-19-bolt-sizes/caliper.jpeg
     teaser: /assets/images/2025-10-19-bolt-sizes/caliper.jpeg
     caption: "If you buy the tools, you'll find a use for them."
+tags:
+  - Gear
 ---
 Bolts on ice tools and crampons wear out and fail. Unfortunately, it can be a pain to replace them. I've taken calipers and a thread checker to my collection of tools and crampons to try to help with sizing. Sourcing them is another challenge. If you're in a city, try to find a store dedicated to fasteners, or check big box home improvement stores. In a smaller town your best bet might be buying a box of a hundred off of Amazon and sharing with friends. 
 

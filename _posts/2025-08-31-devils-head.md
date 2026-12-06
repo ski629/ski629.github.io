@@ -7,6 +7,8 @@ header:
     overlay_image: /assets/images/2025-08-31-devils-head/burntforest.jpeg
     teaser: /assets/images/2025-08-31-devils-head/burntforest.jpeg
     caption: "The aftermath of a forest fire on Bastion Ridge."
+tags:
+  - New Routes
 ---
 I’m hooked on alpine exploration. When Raph Slawinski asked me to join him to check out a possible line on Devil’s Head in the Ghost River Wilderness, he warned me that it might not go. We might be *‘taking our gear for a walk.’* And it would be a reasonably long walk, at around 18 kilometres and 1,600 meters round trip.
 

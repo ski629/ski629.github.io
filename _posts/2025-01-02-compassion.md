@@ -7,6 +7,8 @@ header:
   overlay_image: /assets/images/kain rescue.jpg
   teaser: /assets/images/kain rescue.jpg
   caption: "A rescue on the Kain Route, on Bugaboo Spire"
+tags:
+  - Musings
 ---
 
 

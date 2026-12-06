@@ -7,6 +7,8 @@ header:
   overlay_image: /assets/images/takrap.jpg
   teaser: /assets/images/takrap.jpg
   caption: "Rappeling Takakkaw Falls, Photo credit: Tim Banfield"
+tags:
+  - Technical Systems
 ---
 I was standing at a belay on the Stanley Headwall, waiting while my partner rappeled. Our tagline was shorter than our lead line, but it didn't matter; we were pretty sure our tails touched the ground.
 

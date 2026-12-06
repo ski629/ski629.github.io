@@ -11,6 +11,8 @@ toc: true
 toc_label: "Navigation"
 toc_icon: "wrench"
 toc_sticky: true
+tags:
+  - New Routes
 ---
 
 This summer, I took the two week ACMG Apprentice Alpine Guide training course, trained a whole bunch on classic routes, and eventually passed the two week exam. It was an extremely valuable experience, but also quite stressful. And the whole time, front of mind, was how to manage risk to an institutional standard.

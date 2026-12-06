@@ -10,6 +10,9 @@ toc: true
 toc_label: "Navigation"
 toc_icon: "wrench"
 toc_sticky: true
+tags:
+  - Gear
+  - Training
 ---
 Load cells are a great way to measure force for no-hangs (or tool-hangs), but they can be pricey. I hacked my own together, and shortly after discovered a couple other good options.
 

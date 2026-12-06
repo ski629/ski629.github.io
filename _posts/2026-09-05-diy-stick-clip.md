@@ -6,6 +6,8 @@ header:
     overlay_image: /assets/images/2026-09-05-diy-stick-clip/header.jpeg
     teaser: /assets/images/2026-09-05-diy-stick-clip/header.jpeg
     caption: "Think of all the hang dogging you could do with a stick clip on your harness!"
+tags:
+  - Gear
 ---
 You're climbing your project or shopping for a new one, and you want to cheat past a sequence. You could send a bight down and tag your big stick clip up, but life is easier when you have an adequate one already on your harness.
 
