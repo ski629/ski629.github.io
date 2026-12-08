@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Rasputin Roof - M9, 50m"
-share: false
 excerpt: Another one for the "I can't believe this hasn't been climbed already" collection
 header:
     overlay_image: /assets/images/2024-01-06-rasputin-roof/cover.jpeg

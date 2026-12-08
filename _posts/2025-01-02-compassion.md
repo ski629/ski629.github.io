@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Respond to accidents with compassion"
-share: false
 excerpt: We don't have a right to learn from other people's misfortune.
 header:
   overlay_image: /assets/images/kain rescue.jpg

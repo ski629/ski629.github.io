@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Devils Head Northeast Corner - 5.10-, 195m"
-share: false
 excerpt: Tugging the Devil's tail
 header:
     overlay_image: /assets/images/2025-08-31-devils-head/burntforest.jpeg

@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "The Stoke Scale"
-share: false
 excerpt: It's like the Fun Scale, but for Stoke
 header:
     overlay_image: /assets/images/2026-04-08-stoke-scale/tounge.jpeg

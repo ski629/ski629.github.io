@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Embrace the stacked rappel"
-share: false
 excerpt: Stacked rappels help mitigate two of the most common rappeling errors.
 header:
   overlay_image: /assets/images/takrap.jpg

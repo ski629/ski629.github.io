@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Winter Training - Hang lots, pull hard, stay limber"
-share: false
 excerpt: A simple regimen that only takes three or four hours a week
 header:
   overlay_image: /assets/images/alcatraz cut.jpg

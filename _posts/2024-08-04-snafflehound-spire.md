@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Snafflehound Spine - 5.10+, TD+"
-share: false
 excerpt: Wherein our dreams are nearly crushed by a rodent
 header:
     overlay_image: /assets/images/2024-08-04-snafflehound-spire/cover.jpeg

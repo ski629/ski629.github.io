@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Ice Tools for Small Hands"
-share: false
 excerpt: Adapting your favorite tool for your hand size
 header:
   overlay_image: /assets/images/bunclimbing.jpg

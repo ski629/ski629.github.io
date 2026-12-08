@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Against My Better Judgement - 5.11R 325m"
-share: false
 excerpt: Faith in my persuasive (pervasive?) optimism often gets Gavin in trouble, but in my defense, this line was his idea.
 header:
     overlay_image: /assets/images/2026-10-17-judgement/header.jpeg

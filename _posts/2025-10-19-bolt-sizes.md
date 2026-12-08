@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Bolt Sizes for Crampon & Ice Tools"
-share: false
 excerpt: Why don't manufacturers publish this information?
 header:
     overlay_image: /assets/images/2025-10-19-bolt-sizes/caliper.jpeg

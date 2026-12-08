@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Ice Climbing Responsibility Code"
-share: false
 excerpt: Basic rules to have a good time climbing in the Rockies
 header:
   overlay_image: /assets/images/routename.jpg

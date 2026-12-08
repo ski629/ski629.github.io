@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Non-climbing knots that climbers should know"
-share: false
 excerpt: Setting up a hammock? Securing a tarp? Not everything needs to be a bowline, a clove hitch, or an overhand.
 header:
     overlay_image: /assets/images/2026-05-19-non-climbing-knots/hammock.jpg

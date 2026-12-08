@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Addiction - M7+ WI5 150m"
-share: false
 excerpt: I don't have a problem, you do!
 header:
     overlay_image: /assets/images/2026-04-03-addiction/header.jpeg

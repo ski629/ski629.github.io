@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "You Shouldn’t Be Falling on Your Tethers (Or Should You?)"
-share: false
 excerpt: Although it’s a leashless world, ice tool tethers still have a place. Learn how some of the best are adapting these basic tools to some off-label uses.
 header:
   overlay_image: /assets/images/nicksnap.jpg

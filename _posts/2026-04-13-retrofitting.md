@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Retrofitting in the Canadian Rockies"
-share: false
 excerpt: The fixed gear, tools, and tactics we use in our mountains
 header:
     overlay_image: /assets/images/2026-04-13-retrofitting/gearpile.jpeg

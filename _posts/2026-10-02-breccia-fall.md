@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Breccia (Betcha) Won’t Do That Again / Fall Festival (5.10R 105m / 5.8 100m)"
-share: false
 excerpt: I will not, in fact, be doing that again. I mean, I'll probably do something exceedingly similar, but not that.
 header:
     overlay_image: /assets/images/2026-10-02-breccia-festival/banner.jpeg

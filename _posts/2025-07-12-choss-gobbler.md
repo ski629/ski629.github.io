@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Confessions of a Choss Gobbler - 5.11- A0 440m TD"
-share: false
 excerpt: My confession is that I do not know why I like to gobble choss.
 header:
     overlay_image: /assets/images/2025-07-12-choss-gobbler/cover.jpeg

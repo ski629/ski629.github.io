@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Partner first, or objective first? What's your orientation?"
-share: false
 excerpt: A chronic objective-first-er preaches about the partner-first way
 header:
     overlay_image: /assets/images/2026-04-17-orientation/header.jpeg

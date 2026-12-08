@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Juggernaut - 5.9 550m D-"
-share: false
 excerpt: Juggernaut, because there's jugs everywhere and you can't stop rolling
 header:
     overlay_image: /assets/images/2026-09-09-juggernaut/header.jpeg

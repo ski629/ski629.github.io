@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "Slipstream"
-share: false
 excerpt: Alpine climbing is always an adventure, you just never know which part.
 header:
     overlay_image: /assets/images/2026-04-27-slipstream/cover.jpeg

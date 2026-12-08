@@ -1,7 +1,6 @@
 ---
 layout: single
 title:  "The Real Small Drip - M9+ WI3+ 185m"
-share: false
 excerpt: Size isn’t everything
 header:
     overlay_image: /assets/images/2025-12-04-the-real-small-drip/header.jpg

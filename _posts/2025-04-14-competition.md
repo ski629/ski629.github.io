@@ -1,7 +1,6 @@
 ---
 layout: single
 title: Competition
-share: false
 excerpt: A feedback loop of inspiration
 header:
   overlay_image: /assets/images/festiglacegroup.jpg
