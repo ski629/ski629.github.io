@@ -9,4 +9,4 @@ header:
   overlay_image: /assets/images/bluestone.jpeg
   caption: "Photo credit: Jeff Mercier"
 ---
-*Looking for a specific topic? [Browse all posts by tag &rarr;](/tags/)*
+{% include taxonomy-index.md locale=locale taxonomies=site.tags %}
